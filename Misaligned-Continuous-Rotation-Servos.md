@@ -66,7 +66,7 @@ Another method is to declare a CR Servo as a regular servo, as in `private Servo
 
         telemetry.addData("Status", "Running: " + runtime.toString());
         //The current value of position to telemetry
-        telemetry.addData("Current Position", position)
+        telemetry.addData("Current Position", position);
         telemetry.update();
     }
 
