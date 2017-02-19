@@ -1,0 +1,1 @@
+Due to the finicky nature of i2c ports, using multiple color sensors can be difficult without prior knowledge. For us, we spent a long time trying to find where in our code we went wrong, when really our dim couldn't distinguish between the many sensors we were plugging into it.
