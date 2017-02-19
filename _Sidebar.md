@@ -2,5 +2,5 @@
 * [[Issues|Issues]]
     * [[Building Encoders for NeveRest 40s|Building Encoders for NeveRest 40s]]
     * [[Using Multiple Color Sensors|Using Multiple Color Sensors]]
-    * [[Misaligned CR Servos|Misaligned CR Servos]]
+    * [[Misaligned CR Servos|Misaligned Continuous Rotation Servos]]
     * [[OpMode Stuck in Loop|OpMode Stuck in Loop]]
