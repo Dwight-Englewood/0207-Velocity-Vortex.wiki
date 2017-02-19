@@ -1,4 +1,4 @@
-Continuous Rotation (CR) servos are incredibly useful when you need motor-like movement but don't have the room for a full motor. Sadly, they are often misaligned and require the programmers to find the specific values at which they are at rest and at full speed. This was something we didn't realize for much of the season, and we found our CR servos moving continuously during matches instead of sitting still as expected.
+Continuous Rotation (CR) servos are incredibly useful when you need motor-like movement but don't have the room for a full motor. 
 
 #### How Servos and CR Servos work
 Servos are a small motor, that through a potentiometer, has it's range limited. The potentiometer turns as the motor does; thus, once the motor reaches the min or max distance, the potientiometer
