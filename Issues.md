@@ -1,5 +1,4 @@
-
-This year there have been numerous issues that we as programmers have had to address. At times it felt like nothing worked. But, having now found fixes for the vast majority of issues we have had, we will be sharing said fixes here. Issues we have had included:
+This year there have been numerous issues that we as programmers have had to address. At times it has felt like nothing works. But, having now fixed the vast majority of issues we have had, we wwould like to share what we have found. Issues we have had include:
 
 * Building encoders for AndyMark NeveRest 40 motors 
 * Using multiple color sensors at once
