@@ -1,0 +1,1 @@
+In order to make complicated yet consistent autonomous modes, encoders are required on your drive motors.
