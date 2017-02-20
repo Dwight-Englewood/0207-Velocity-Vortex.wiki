@@ -1,4 +1,4 @@
-Continuous Rotation (CR) servos are incredibly useful when you need motor-like movement but don't have the room for a full motor. 
+Continuous Rotation (CR) servos are incredibly useful when you need motor-like movement but don't have the room for a full motor. For this reason we found ourselves using them a lot in our robot for everything from ball intake to beacon pokers. In order to get them to work we often had to correct misalignment in the physical servo with code. Here is how we did it. 
 
 #### How Servos and CR Servos work
 Servos are a small motor, that through a potentiometer, has it's range limited. The potentiometer turns as the motor does; thus, once the motor reaches the min or max distance, the potientiometer
