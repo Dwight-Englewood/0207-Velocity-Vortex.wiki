@@ -15,6 +15,12 @@ program, but should be demonstrable in at least one autonomous program.
 ## Sensors Used
 List the sensors used to control the robot and a brief description of how they are used.
 
+Left and Right MR Color Sensors - Used for autonomous beacon recognition  
+Elevator MR Color Sensor - Used for intake ball color detection  
+Bottom Optical Distance Sensor - Used for detecting the white line in front of beacons.
+
+Total: 3 Color Sensors, 1 Optical Distance Sensor
+
 ## Key Algorithms
 List the key algorithms that make your robot unique or are vital to its success on the field. Particularly complex
 or unique algorithms or those that integrate the use of multiple sensors are good candidates to highlight here.
