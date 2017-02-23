@@ -4,3 +4,4 @@
     * [[Using Multiple Color Sensors|Using Multiple Color Sensors]]
     * [[Misaligned CR Servos|Misaligned Continuous Rotation Servos]]
     * [[OpMode Stuck in Loop|OpMode Stuck in Loop]]
+* [[Control Award|Control Award]]
