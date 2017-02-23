@@ -2,5 +2,5 @@ This year there have been numerous issues that we as programmers have had to add
 
 * [[Building encoders for AndyMark NeveRest 40 motors|Building Encoders for NeveRest 40s]]
 * [[Using multiple color sensors at once|Using Multiple Color Sensors]]
-* [[Finding the correct values for non centered CR Servos|Misaligned CR Servos]]
+* [[Finding the correct values for non centered CR Servos|Misaligned Continuous Rotation Servos]]
 * [["OpMode stuck in loop" errors during Auton|OpMode Stuck in Loop]]
