@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[Issues|Issues / Projects]]
+* [[Issues / Projects|Issues / Projects]]
     * [[Building Encoders for NeveRest 40s|Building Encoders for NeveRest 40s]]
     * [[Using Multiple Color Sensors|Using Multiple Color Sensors]]
     * [[Misaligned CR Servos|Misaligned Continuous Rotation Servos]]
