@@ -1,0 +1,1 @@
+In our linear motion design, if you raise it up too high, the whole thing will break. This prompted us to create a limiter for the maximum height you can raise it up in the code. 
