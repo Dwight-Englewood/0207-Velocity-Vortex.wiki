@@ -31,8 +31,10 @@ List the key algorithms that make your robot unique or are vital to its success 
 
 * Invert driving 
 * Servo Logic
-* Cap Logic
-* 
+* Automatic fork drop
+* Linear motion height lock
+* Speed up / Slow down in Auton
+* Automatic Beacon Press
 
 ## Driver Controlled Enhancements
 List any advanced control elements that are used during the driver controlled period to enhance performance.
