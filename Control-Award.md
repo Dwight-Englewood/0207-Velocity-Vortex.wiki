@@ -12,6 +12,11 @@ judges understand key developmental activity.
 List the overall actions that the robot is capable of completing. These should include scoring actions as well as other positioning and defensive operations. The robot does not have to do accomplish all these in every
 program, but should be demonstrable in at least one autonomous program.
 
+* Hit 2 beacons
+* Shoot 2 balls
+* Knock cap ball / park
+* Multiple autonomous modes so that we can best compliment our alliance partner
+
 ## Sensors Used
 List the sensors used to control the robot and a brief description of how they are used.
 
@@ -22,8 +27,12 @@ Bottom Optical Distance Sensor - Used for detecting the white line in front of b
 Total: 3 Color Sensors, 1 Optical Distance Sensor
 
 ## Key Algorithms
-List the key algorithms that make your robot unique or are vital to its success on the field. Particularly complex
-or unique algorithms or those that integrate the use of multiple sensors are good candidates to highlight here.
+List the key algorithms that make your robot unique or are vital to its success on the field. Particularly complex or unique algorithms or those that integrate the use of multiple sensors are good candidates to highlight here.
+
+* Invert driving 
+* Servo Logic
+* Cap Logic
+* 
 
 ## Driver Controlled Enhancements
 List any advanced control elements that are used during the driver controlled period to enhance performance.
