@@ -6,5 +6,6 @@ This year there have been numerous issues that we as programmers have had to add
 * [["OpMode stuck in loop" errors during Auton & slipping issues|OpMode Stuck in Loop]]
 * [["Unfortunately, Launcher has stopped" Error| ZTE Launcher]]
 * [[Linear Motion raising too high | Linear Motion height limiter]]
+* [[Automatic Fork-Drop | Auto Fork-Drop]]
 * [[Adding non-static driving ability | Non-Static motor powers]]
 
