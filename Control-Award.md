@@ -35,6 +35,7 @@ List the key algorithms that make your robot unique or are vital to its success 
 * Linear motion height lock
 * Speed up / Slow down in Auton
 * Automatic Beacon Press
+* Automatic Ball rejection
 
 ## Driver Controlled Enhancements
 List any advanced control elements that are used during the driver controlled period to enhance performance.
