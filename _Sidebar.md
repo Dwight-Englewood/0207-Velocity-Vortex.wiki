@@ -6,5 +6,6 @@
     * [["OpMode stuck in loop" Errors during Auton & Slipping Issues|OpMode Stuck in Loop]]
     * [["Unfortunately, Launcher has stopped" Error| ZTE Launcher]]
     * [[Linear Motion Raising Too High | Linear Motion height limiter]]
+    * [[Automatic Fork-Drop|Auto Fork-Drop]]
     * [[Adding Non-Static Driving Ability | Non-Static motor powers]]
 * [[Control Award|Control Award]]
