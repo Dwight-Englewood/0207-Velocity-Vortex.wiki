@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[Issues / Projects|Issues / Projects]]
+* [[Issues / Projects|Issues and Projects]]
     * [[Building encoders for AndyMark NeveRest 40 motors|Building Encoders for NeveRest 40s]]
     * [[Using Multiple Color Sensors |Using Multiple Color Sensors]]
     * [[Finding the Correct Values for Non-Centered CR Servos|Misaligned Continuous Rotation Servos]]
